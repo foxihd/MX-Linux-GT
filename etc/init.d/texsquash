@@ -18,6 +18,8 @@ start () {
     mkdir /mnt/texlive
     mount /usr/share/texlive.sqsh /mnt/texlive -t squashfs
     /mnt/texlive/bin/x86_64-linux/tlmgr path add
+  else
+    rm /usr/share/applications/gummi.desktop
   fi
 }
 
